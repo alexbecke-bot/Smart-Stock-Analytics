@@ -1,0 +1,1 @@
+Executar dashboard: streamlit run dashboard/app.py
