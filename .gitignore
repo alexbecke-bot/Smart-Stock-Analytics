@@ -1,8 +1,21 @@
+# Sistema
 .DS_Store
+
+# Python
 __pycache__/
 *.py[cod]
+
+# Ambientes virtuais
 .venv/
 venv/
 env/
 .env
+
+# Jupyter
 .ipynb_checkpoints/
+
+# Resultados gerados
+outputs/
+
+# Dados processados
+data/processed/
